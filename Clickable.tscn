@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dkup2eflx5h8d"]
+
+[ext_resource type="Texture2D" uid="uid://b0eadtsexxd5x" path="res://Icon For Buttons.png" id="1_4wfqe"]
+[ext_resource type="Script" uid="uid://ckb6s2wj2doqq" path="res://Button code.gd" id="2_20qh0"]
+
+[node name="Button" type="Button" unique_id=255281771]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.018000001
+anchor_bottom = 0.034
+offset_right = -12.736002
+offset_bottom = -14.0320015
+action_mode = 0
+icon = ExtResource("1_4wfqe")
+flat = true
+expand_icon = true
+script = ExtResource("2_20qh0")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
