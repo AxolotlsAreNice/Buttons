@@ -1,6 +1,8 @@
 [gd_scene format=3 uid="uid://5eh8ilicfufb"]
 
 [ext_resource type="PackedScene" uid="uid://dkup2eflx5h8d" path="res://Clickable.tscn" id="1_glv2v"]
+[ext_resource type="Texture2D" uid="uid://b6mb2tgveh6pf" path="res://Icon For Buttons.png" id="2_r0du0"]
+[ext_resource type="PackedScene" uid="uid://5hokbnnmemk6" path="res://Color picker.tscn" id="2_uu6xs"]
 
 [node name="Node2D" type="Node2D" unique_id=576425148]
 
@@ -12,16 +14,16 @@ offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button9" parent="." unique_id=32896834 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 1.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button10" parent="." unique_id=321837393 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 16.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
@@ -82,16 +84,16 @@ offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button12" parent="." unique_id=155940864 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 31.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button13" parent="." unique_id=888657910 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 46.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
@@ -145,14 +147,13 @@ offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2004844991]
-visible = false
 position = Vector2(94, 61)
 zoom = Vector2(5.39, 5.39)
 
 [node name="Button21" parent="." unique_id=161538834 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 1.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
@@ -171,58 +172,58 @@ offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button24" parent="." unique_id=856716182 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 1.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button25" parent="." unique_id=4184579 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 1.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button26" parent="." unique_id=750334880 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 1.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 20.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button27" parent="." unique_id=784836466 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 16.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button28" parent="." unique_id=423585020 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 16.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button29" parent="." unique_id=255717887 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 16.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button30" parent="." unique_id=1304220661 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 16.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 35.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button31" parent="." unique_id=617861556 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 31.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
@@ -241,51 +242,51 @@ offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button34" parent="." unique_id=1202460217 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 31.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button35" parent="." unique_id=510719687 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 31.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button36" parent="." unique_id=470568670 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 31.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 50.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button37" parent="." unique_id=1998216951 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 46.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button38" parent="." unique_id=853468561 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 46.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button39" parent="." unique_id=525755529 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 46.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button40" parent="." unique_id=2043359078 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 46.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
@@ -297,16 +298,16 @@ offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button42" parent="." unique_id=499741406 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 61.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button43" parent="." unique_id=1212647722 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 76.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
@@ -367,16 +368,16 @@ offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button52" parent="." unique_id=2081590859 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 91.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button53" parent="." unique_id=1536754145 instance=ExtResource("1_glv2v")]
-offset_left = 17.0
+offset_left = 16.0
 offset_top = 106.0
-offset_right = 37.0
+offset_right = 36.0
 offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
@@ -430,9 +431,9 @@ offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button61" parent="." unique_id=1742631295 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 61.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
@@ -451,58 +452,58 @@ offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button64" parent="." unique_id=1427670748 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 61.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button65" parent="." unique_id=917368079 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 61.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button66" parent="." unique_id=1768131080 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 61.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 80.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button67" parent="." unique_id=531578346 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 76.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button68" parent="." unique_id=627899732 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 76.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button69" parent="." unique_id=1638512748 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 76.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button70" parent="." unique_id=989618298 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 76.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 95.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button71" parent="." unique_id=1553338446 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 91.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
@@ -521,50 +522,62 @@ offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button74" parent="." unique_id=398052297 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 91.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button75" parent="." unique_id=1774631278 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 91.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button76" parent="." unique_id=1794817065 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 91.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 110.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button77" parent="." unique_id=974530184 instance=ExtResource("1_glv2v")]
-offset_left = 105.0
+offset_left = 106.0
 offset_top = 106.0
-offset_right = 125.0
+offset_right = 126.0
 offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button78" parent="." unique_id=2021759186 instance=ExtResource("1_glv2v")]
-offset_left = 120.0
+offset_left = 121.0
 offset_top = 106.0
-offset_right = 140.0
+offset_right = 141.0
 offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button79" parent="." unique_id=1063141744 instance=ExtResource("1_glv2v")]
-offset_left = 135.0
+offset_left = 136.0
 offset_top = 106.0
-offset_right = 155.0
+offset_right = 156.0
 offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Button80" parent="." unique_id=1358203365 instance=ExtResource("1_glv2v")]
-offset_left = 150.0
+offset_left = 151.0
 offset_top = 106.0
-offset_right = 170.0
+offset_right = 171.0
 offset_bottom = 125.0
 metadata/_edit_use_anchors_ = true
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=33152202]
+modulate = Color(0.2542059, 0.2542059, 0.25420588, 1)
+position = Vector2(184.00002, 57)
+scale = Vector2(2.0000002, 2)
+texture = ExtResource("2_r0du0")
+
+[node name="Button81" parent="." unique_id=1446775821 instance=ExtResource("2_uu6xs")]
+offset_left = 173.0
+offset_top = 46.0
+offset_right = 195.0
+offset_bottom = 69.0

@@ -17,6 +17,10 @@ config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/show_image=false
 config/icon="uid://b0eadtsexxd5x"
 
+[autoload]
+
+ColorPickerSave="*uid://dqaa6tqnbcmv3"
+
 [display]
 
 window/stretch/mode="canvas_items"

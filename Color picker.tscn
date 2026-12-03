@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://5hokbnnmemk6"]
+
+[ext_resource type="Texture2D" uid="uid://b6mb2tgveh6pf" path="res://Icon For Buttons.png" id="1_4nfcx"]
+[ext_resource type="Script" uid="uid://dw5uft7w03toa" path="res://Color Picker Code.gd" id="2_4nfcx"]
+
+[node name="Button" type="Button" unique_id=255281771]
+texture_filter = 1
+anchors_preset = -1
+anchor_right = 0.018000001
+anchor_bottom = 0.034
+offset_right = -12.736002
+offset_bottom = -14.0320015
+action_mode = 0
+icon = ExtResource("1_4nfcx")
+flat = true
+expand_icon = true
+script = ExtResource("2_4nfcx")
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]
