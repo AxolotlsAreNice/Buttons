@@ -24,6 +24,18 @@ func _on_pressed() -> void:
 	elif Pressed_value == 6:
 		modulate = Color.ORANGE
 		Pressed_value = 7
+	elif Pressed_value == 7:
+		modulate = Color.AQUA
+		Pressed_value = 8
+	elif Pressed_value == 8:
+		modulate = Color.MEDIUM_AQUAMARINE
+		Pressed_value = 9
+	elif Pressed_value == 9:
+		modulate = Color.AQUAMARINE
+		Pressed_value = 10
+	elif Pressed_value == 10:
+		modulate = Color.BLACK
+		Pressed_value = 11
 	else:
 		modulate = Color.WHITE
 		Pressed_value = 0

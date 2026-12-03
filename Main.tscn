@@ -145,5 +145,426 @@ offset_bottom = 65.0
 metadata/_edit_use_anchors_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2004844991]
-position = Vector2(54, 33)
-zoom = Vector2(8.84, 8.84)
+visible = false
+position = Vector2(94, 61)
+zoom = Vector2(5.39, 5.39)
+
+[node name="Button21" parent="." unique_id=161538834 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 1.0
+offset_right = 125.0
+offset_bottom = 20.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button22" parent="." unique_id=164847989 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 1.0
+offset_right = 111.0
+offset_bottom = 20.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button23" parent="." unique_id=1235713976 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 16.0
+offset_right = 111.0
+offset_bottom = 35.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button24" parent="." unique_id=856716182 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 1.0
+offset_right = 140.0
+offset_bottom = 20.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button25" parent="." unique_id=4184579 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 1.0
+offset_right = 155.0
+offset_bottom = 20.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button26" parent="." unique_id=750334880 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 1.0
+offset_right = 170.0
+offset_bottom = 20.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button27" parent="." unique_id=784836466 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 16.0
+offset_right = 125.0
+offset_bottom = 35.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button28" parent="." unique_id=423585020 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 16.0
+offset_right = 140.0
+offset_bottom = 35.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button29" parent="." unique_id=255717887 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 16.0
+offset_right = 155.0
+offset_bottom = 35.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button30" parent="." unique_id=1304220661 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 16.0
+offset_right = 170.0
+offset_bottom = 35.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button31" parent="." unique_id=617861556 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 31.0
+offset_right = 125.0
+offset_bottom = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button32" parent="." unique_id=153494507 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 31.0
+offset_right = 111.0
+offset_bottom = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button33" parent="." unique_id=1017559763 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 46.0
+offset_right = 111.0
+offset_bottom = 65.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button34" parent="." unique_id=1202460217 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 31.0
+offset_right = 140.0
+offset_bottom = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button35" parent="." unique_id=510719687 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 31.0
+offset_right = 155.0
+offset_bottom = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button36" parent="." unique_id=470568670 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 31.0
+offset_right = 170.0
+offset_bottom = 50.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button37" parent="." unique_id=1998216951 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 46.0
+offset_right = 125.0
+offset_bottom = 65.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button38" parent="." unique_id=853468561 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 46.0
+offset_right = 140.0
+offset_bottom = 65.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button39" parent="." unique_id=525755529 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 46.0
+offset_right = 155.0
+offset_bottom = 65.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button40" parent="." unique_id=2043359078 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 46.0
+offset_right = 170.0
+offset_bottom = 65.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button41" parent="." unique_id=1088023169 instance=ExtResource("1_glv2v")]
+offset_left = 31.0
+offset_top = 61.0
+offset_right = 51.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button42" parent="." unique_id=499741406 instance=ExtResource("1_glv2v")]
+offset_left = 17.0
+offset_top = 61.0
+offset_right = 37.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button43" parent="." unique_id=1212647722 instance=ExtResource("1_glv2v")]
+offset_left = 17.0
+offset_top = 76.0
+offset_right = 37.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button44" parent="." unique_id=496782857 instance=ExtResource("1_glv2v")]
+offset_left = 46.0
+offset_top = 61.0
+offset_right = 66.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button45" parent="." unique_id=1558118183 instance=ExtResource("1_glv2v")]
+offset_left = 61.0
+offset_top = 61.0
+offset_right = 81.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button46" parent="." unique_id=1880872509 instance=ExtResource("1_glv2v")]
+offset_left = 76.0
+offset_top = 61.0
+offset_right = 96.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button47" parent="." unique_id=1488474189 instance=ExtResource("1_glv2v")]
+offset_left = 31.0
+offset_top = 76.0
+offset_right = 51.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button48" parent="." unique_id=1934708727 instance=ExtResource("1_glv2v")]
+offset_left = 46.0
+offset_top = 76.0
+offset_right = 66.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button49" parent="." unique_id=725525262 instance=ExtResource("1_glv2v")]
+offset_left = 61.0
+offset_top = 76.0
+offset_right = 81.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button50" parent="." unique_id=2118891738 instance=ExtResource("1_glv2v")]
+offset_left = 76.0
+offset_top = 76.0
+offset_right = 96.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button51" parent="." unique_id=2021804493 instance=ExtResource("1_glv2v")]
+offset_left = 31.0
+offset_top = 91.0
+offset_right = 51.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button52" parent="." unique_id=2081590859 instance=ExtResource("1_glv2v")]
+offset_left = 17.0
+offset_top = 91.0
+offset_right = 37.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button53" parent="." unique_id=1536754145 instance=ExtResource("1_glv2v")]
+offset_left = 17.0
+offset_top = 106.0
+offset_right = 37.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button54" parent="." unique_id=1989685393 instance=ExtResource("1_glv2v")]
+offset_left = 46.0
+offset_top = 91.0
+offset_right = 66.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button55" parent="." unique_id=1287922815 instance=ExtResource("1_glv2v")]
+offset_left = 61.0
+offset_top = 91.0
+offset_right = 81.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button56" parent="." unique_id=1092001260 instance=ExtResource("1_glv2v")]
+offset_left = 76.0
+offset_top = 91.0
+offset_right = 96.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button57" parent="." unique_id=109339232 instance=ExtResource("1_glv2v")]
+offset_left = 31.0
+offset_top = 106.0
+offset_right = 51.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button58" parent="." unique_id=897247713 instance=ExtResource("1_glv2v")]
+offset_left = 46.0
+offset_top = 106.0
+offset_right = 66.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button59" parent="." unique_id=218903610 instance=ExtResource("1_glv2v")]
+offset_left = 61.0
+offset_top = 106.0
+offset_right = 81.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button60" parent="." unique_id=817102513 instance=ExtResource("1_glv2v")]
+offset_left = 76.0
+offset_top = 106.0
+offset_right = 96.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button61" parent="." unique_id=1742631295 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 61.0
+offset_right = 125.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button62" parent="." unique_id=1030596669 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 61.0
+offset_right = 111.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button63" parent="." unique_id=686947370 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 76.0
+offset_right = 111.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button64" parent="." unique_id=1427670748 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 61.0
+offset_right = 140.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button65" parent="." unique_id=917368079 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 61.0
+offset_right = 155.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button66" parent="." unique_id=1768131080 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 61.0
+offset_right = 170.0
+offset_bottom = 80.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button67" parent="." unique_id=531578346 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 76.0
+offset_right = 125.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button68" parent="." unique_id=627899732 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 76.0
+offset_right = 140.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button69" parent="." unique_id=1638512748 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 76.0
+offset_right = 155.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button70" parent="." unique_id=989618298 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 76.0
+offset_right = 170.0
+offset_bottom = 95.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button71" parent="." unique_id=1553338446 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 91.0
+offset_right = 125.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button72" parent="." unique_id=49503663 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 91.0
+offset_right = 111.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button73" parent="." unique_id=1273702094 instance=ExtResource("1_glv2v")]
+offset_left = 91.0
+offset_top = 106.0
+offset_right = 111.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button74" parent="." unique_id=398052297 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 91.0
+offset_right = 140.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button75" parent="." unique_id=1774631278 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 91.0
+offset_right = 155.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button76" parent="." unique_id=1794817065 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 91.0
+offset_right = 170.0
+offset_bottom = 110.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button77" parent="." unique_id=974530184 instance=ExtResource("1_glv2v")]
+offset_left = 105.0
+offset_top = 106.0
+offset_right = 125.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button78" parent="." unique_id=2021759186 instance=ExtResource("1_glv2v")]
+offset_left = 120.0
+offset_top = 106.0
+offset_right = 140.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button79" parent="." unique_id=1063141744 instance=ExtResource("1_glv2v")]
+offset_left = 135.0
+offset_top = 106.0
+offset_right = 155.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true
+
+[node name="Button80" parent="." unique_id=1358203365 instance=ExtResource("1_glv2v")]
+offset_left = 150.0
+offset_top = 106.0
+offset_right = 170.0
+offset_bottom = 125.0
+metadata/_edit_use_anchors_ = true

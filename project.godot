@@ -21,6 +21,7 @@ config/icon="uid://b0eadtsexxd5x"
 
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
+mouse_cursor/custom_image="uid://dafnjg3aidux4"
 
 [physics]
 
