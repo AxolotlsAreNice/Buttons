@@ -6,6 +6,7 @@ var Pressed_max = Colors.size() - 1
 
 func _ready():
 	ColorPickerSave.color_picked = Color.WHITE
+	print(Pressed_max)
 
 func _on_pressed() -> void:
 	if Pressed_value > Pressed_max:

@@ -15,7 +15,7 @@ config/description="Simple Project, Just click the buttons and they change color
 run/main_scene="uid://5eh8ilicfufb"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/show_image=false
-config/icon="uid://b0eadtsexxd5x"
+config/icon="uid://b6mb2tgveh6pf"
 
 [autoload]
 
