@@ -1,20 +1,24 @@
 [gd_scene format=3 uid="uid://dkup2eflx5h8d"]
 
 [ext_resource type="Texture2D" uid="uid://b6mb2tgveh6pf" path="res://Icon For Buttons.png" id="1_4wfqe"]
-[ext_resource type="Script" uid="uid://ckb6s2wj2doqq" path="res://Button code.gd" id="2_20qh0"]
+[ext_resource type="Script" uid="uid://dlsfvrdpo5cfs" path="res://clickable.gd" id="2_20qh0"]
 
-[node name="Button" type="Button" unique_id=255281771]
+[node name="Sprite2D" type="Sprite2D" unique_id=594234993]
 texture_filter = 1
-anchors_preset = -1
-anchor_right = 0.018000001
-anchor_bottom = 0.034
-offset_right = -12.736002
-offset_bottom = -14.0320015
-action_mode = 0
-icon = ExtResource("1_4wfqe")
-flat = true
-expand_icon = true
+position = Vector2(-3.5762787e-07, -3.5762787e-07)
+scale = Vector2(1.4999999, 1.4999999)
+texture = ExtResource("1_4wfqe")
 script = ExtResource("2_20qh0")
 
-[connection signal="mouse_entered" from="." to="." method="_on_mouse_entered"]
-[connection signal="pressed" from="." to="." method="_on_pressed"]
+[node name="Button" type="Button" parent="." unique_id=717345775]
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -8.0
+offset_top = -8.000001
+flat = true
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

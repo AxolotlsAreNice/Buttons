@@ -1,19 +1,60 @@
 [gd_scene format=3 uid="uid://5hokbnnmemk6"]
 
 [ext_resource type="Texture2D" uid="uid://b6mb2tgveh6pf" path="res://Icon For Buttons.png" id="1_4nfcx"]
-[ext_resource type="Script" uid="uid://dw5uft7w03toa" path="res://Color Picker Code.gd" id="2_4nfcx"]
+[ext_resource type="Script" uid="uid://bhtpu5fqhpfv7" path="res://Color picker code.gd" id="2_4nfcx"]
+[ext_resource type="Texture2D" uid="uid://dycnbkkflgeek" path="res://ARROW.png" id="3_el0df"]
 
-[node name="Button" type="Button" unique_id=255281771]
+[node name="Sprite2D" type="Sprite2D" unique_id=1959033065]
+self_modulate = Color(0.25490198, 0.25490198, 0.25490198, 1)
+scale = Vector2(2, 2)
+texture = ExtResource("1_4nfcx")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=308788285]
 texture_filter = 1
-anchors_preset = -1
-anchor_right = 0.018000001
-anchor_bottom = 0.034
-offset_right = -12.736002
-offset_bottom = -14.0320015
-action_mode = 0
-icon = ExtResource("1_4nfcx")
-flat = true
-expand_icon = true
+scale = Vector2(0.87500006, 0.87500006)
+texture = ExtResource("1_4nfcx")
 script = ExtResource("2_4nfcx")
 
-[connection signal="pressed" from="." to="." method="_on_pressed"]
+[node name="Button" type="Button" parent="Sprite2D" unique_id=962032081]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -9.142857
+offset_top = -16.571424
+offset_right = 1.1428566
+offset_bottom = -8.5714245
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.965, 0.92)
+flat = true
+
+[node name="Button2" type="Button" parent="Sprite2D" unique_id=1321702738]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -9.142857
+offset_top = 0.5714283
+offset_right = 1.1428561
+offset_bottom = 8.571428
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.965, 0.92)
+flat = true
+
+[node name="Arrow" type="Sprite2D" parent="Sprite2D" unique_id=528034183]
+position = Vector2(-1.1920929e-07, -7.4285707)
+scale = Vector2(0.16964287, 0.16071433)
+texture = ExtResource("3_el0df")
+
+[node name="Arrow2" type="Sprite2D" parent="Sprite2D" unique_id=1251062183]
+position = Vector2(-5.4305756e-14, 6.8571424)
+rotation = 3.1415927
+scale = Vector2(0.16964287, 0.16071433)
+texture = ExtResource("3_el0df")
+
+[connection signal="pressed" from="Sprite2D/Button" to="Sprite2D" method="_on_button_pressed"]
+[connection signal="pressed" from="Sprite2D/Button2" to="Sprite2D" method="_on_button_2_pressed"]

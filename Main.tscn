@@ -1,583 +1,392 @@
 [gd_scene format=3 uid="uid://5eh8ilicfufb"]
 
 [ext_resource type="PackedScene" uid="uid://dkup2eflx5h8d" path="res://Clickable.tscn" id="1_glv2v"]
-[ext_resource type="Texture2D" uid="uid://b6mb2tgveh6pf" path="res://Icon For Buttons.png" id="2_r0du0"]
 [ext_resource type="PackedScene" uid="uid://5hokbnnmemk6" path="res://Color picker.tscn" id="2_uu6xs"]
 
 [node name="Node2D" type="Node2D" unique_id=576425148]
-
-[node name="Button" parent="." unique_id=255281771 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 1.0
-offset_right = 51.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button9" parent="." unique_id=32896834 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 1.0
-offset_right = 36.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button10" parent="." unique_id=321837393 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 16.0
-offset_right = 36.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button2" parent="." unique_id=711997428 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 1.0
-offset_right = 66.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button3" parent="." unique_id=1731019935 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 1.0
-offset_right = 81.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button4" parent="." unique_id=1727552978 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 1.0
-offset_right = 96.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button5" parent="." unique_id=1648353515 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 16.0
-offset_right = 51.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button6" parent="." unique_id=478869420 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 16.0
-offset_right = 66.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button7" parent="." unique_id=432722936 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 16.0
-offset_right = 81.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button8" parent="." unique_id=1433598695 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 16.0
-offset_right = 96.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button11" parent="." unique_id=2036842254 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 31.0
-offset_right = 51.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button12" parent="." unique_id=155940864 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 31.0
-offset_right = 36.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button13" parent="." unique_id=888657910 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 46.0
-offset_right = 36.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button14" parent="." unique_id=1250110607 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 31.0
-offset_right = 66.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button15" parent="." unique_id=236312473 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 31.0
-offset_right = 81.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button16" parent="." unique_id=173973411 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 31.0
-offset_right = 96.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button17" parent="." unique_id=1522855572 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 46.0
-offset_right = 51.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button18" parent="." unique_id=84971621 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 46.0
-offset_right = 66.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button19" parent="." unique_id=169083501 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 46.0
-offset_right = 81.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
-
-[node name="Button20" parent="." unique_id=853923771 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 46.0
-offset_right = 96.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=2004844991]
 position = Vector2(94, 61)
 zoom = Vector2(5.39, 5.39)
 
-[node name="Button21" parent="." unique_id=161538834 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 1.0
-offset_right = 126.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D2" parent="." unique_id=594234993 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 14)
 
-[node name="Button22" parent="." unique_id=164847989 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 1.0
-offset_right = 111.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D3" parent="." unique_id=228595014 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 14)
 
-[node name="Button23" parent="." unique_id=1235713976 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 16.0
-offset_right = 111.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D4" parent="." unique_id=509778685 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 14)
 
-[node name="Button24" parent="." unique_id=856716182 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 1.0
-offset_right = 141.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D5" parent="." unique_id=291898668 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 14)
 
-[node name="Button25" parent="." unique_id=4184579 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 1.0
-offset_right = 156.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D6" parent="." unique_id=1682282641 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 14)
 
-[node name="Button26" parent="." unique_id=750334880 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 1.0
-offset_right = 171.0
-offset_bottom = 20.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D7" parent="." unique_id=1332223641 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 14)
 
-[node name="Button27" parent="." unique_id=784836466 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 16.0
-offset_right = 126.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D8" parent="." unique_id=148420482 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 14)
 
-[node name="Button28" parent="." unique_id=423585020 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 16.0
-offset_right = 141.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D9" parent="." unique_id=1347533910 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 14)
 
-[node name="Button29" parent="." unique_id=255717887 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 16.0
-offset_right = 156.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D10" parent="." unique_id=1074392412 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 14)
 
-[node name="Button30" parent="." unique_id=1304220661 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 16.0
-offset_right = 171.0
-offset_bottom = 35.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D11" parent="." unique_id=631832598 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 14)
 
-[node name="Button31" parent="." unique_id=617861556 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 31.0
-offset_right = 126.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D12" parent="." unique_id=1060518417 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 14)
 
-[node name="Button32" parent="." unique_id=153494507 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 31.0
-offset_right = 111.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D13" parent="." unique_id=684376993 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 14)
 
-[node name="Button33" parent="." unique_id=1017559763 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 46.0
-offset_right = 111.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D14" parent="." unique_id=1190696537 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 14)
 
-[node name="Button34" parent="." unique_id=1202460217 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 31.0
-offset_right = 141.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D15" parent="." unique_id=2073591754 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 14)
 
-[node name="Button35" parent="." unique_id=510719687 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 31.0
-offset_right = 156.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D16" parent="." unique_id=102578494 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 26)
 
-[node name="Button36" parent="." unique_id=470568670 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 31.0
-offset_right = 171.0
-offset_bottom = 50.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D17" parent="." unique_id=863896649 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 26)
 
-[node name="Button37" parent="." unique_id=1998216951 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 46.0
-offset_right = 126.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D18" parent="." unique_id=862341517 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 26)
 
-[node name="Button38" parent="." unique_id=853468561 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 46.0
-offset_right = 141.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D19" parent="." unique_id=2060267464 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 26)
 
-[node name="Button39" parent="." unique_id=525755529 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 46.0
-offset_right = 156.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D20" parent="." unique_id=960894947 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 26)
 
-[node name="Button40" parent="." unique_id=2043359078 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 46.0
-offset_right = 171.0
-offset_bottom = 65.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D21" parent="." unique_id=2110461602 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 26)
 
-[node name="Button41" parent="." unique_id=1088023169 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 61.0
-offset_right = 51.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D22" parent="." unique_id=1280762995 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 26)
 
-[node name="Button42" parent="." unique_id=499741406 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 61.0
-offset_right = 36.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D23" parent="." unique_id=26200516 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 26)
 
-[node name="Button43" parent="." unique_id=1212647722 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 76.0
-offset_right = 36.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D24" parent="." unique_id=982311699 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 26)
 
-[node name="Button44" parent="." unique_id=496782857 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 61.0
-offset_right = 66.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D25" parent="." unique_id=629605835 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 26)
 
-[node name="Button45" parent="." unique_id=1558118183 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 61.0
-offset_right = 81.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D26" parent="." unique_id=4692559 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 26)
 
-[node name="Button46" parent="." unique_id=1880872509 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 61.0
-offset_right = 96.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D27" parent="." unique_id=1121225641 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 26)
 
-[node name="Button47" parent="." unique_id=1488474189 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 76.0
-offset_right = 51.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D28" parent="." unique_id=457627815 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 26)
 
-[node name="Button48" parent="." unique_id=1934708727 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 76.0
-offset_right = 66.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D29" parent="." unique_id=678710197 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 26)
 
-[node name="Button49" parent="." unique_id=725525262 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 76.0
-offset_right = 81.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D30" parent="." unique_id=309889135 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 38)
 
-[node name="Button50" parent="." unique_id=2118891738 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 76.0
-offset_right = 96.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D31" parent="." unique_id=1794448080 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 38)
 
-[node name="Button51" parent="." unique_id=2021804493 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 91.0
-offset_right = 51.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D32" parent="." unique_id=1013122135 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 38)
 
-[node name="Button52" parent="." unique_id=2081590859 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 91.0
-offset_right = 36.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D33" parent="." unique_id=682961993 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 38)
 
-[node name="Button53" parent="." unique_id=1536754145 instance=ExtResource("1_glv2v")]
-offset_left = 16.0
-offset_top = 106.0
-offset_right = 36.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D34" parent="." unique_id=971348910 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 38)
 
-[node name="Button54" parent="." unique_id=1989685393 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 91.0
-offset_right = 66.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D35" parent="." unique_id=1005012284 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 38)
 
-[node name="Button55" parent="." unique_id=1287922815 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 91.0
-offset_right = 81.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D36" parent="." unique_id=1302286064 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 38)
 
-[node name="Button56" parent="." unique_id=1092001260 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 91.0
-offset_right = 96.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D37" parent="." unique_id=639809035 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 38)
 
-[node name="Button57" parent="." unique_id=109339232 instance=ExtResource("1_glv2v")]
-offset_left = 31.0
-offset_top = 106.0
-offset_right = 51.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D38" parent="." unique_id=1952368675 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 38)
 
-[node name="Button58" parent="." unique_id=897247713 instance=ExtResource("1_glv2v")]
-offset_left = 46.0
-offset_top = 106.0
-offset_right = 66.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D39" parent="." unique_id=122453064 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 38)
 
-[node name="Button59" parent="." unique_id=218903610 instance=ExtResource("1_glv2v")]
-offset_left = 61.0
-offset_top = 106.0
-offset_right = 81.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D40" parent="." unique_id=1614751053 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 38)
 
-[node name="Button60" parent="." unique_id=817102513 instance=ExtResource("1_glv2v")]
-offset_left = 76.0
-offset_top = 106.0
-offset_right = 96.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D41" parent="." unique_id=1456971216 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 38)
 
-[node name="Button61" parent="." unique_id=1742631295 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 61.0
-offset_right = 126.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D42" parent="." unique_id=1147669667 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 38)
 
-[node name="Button62" parent="." unique_id=1030596669 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 61.0
-offset_right = 111.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D43" parent="." unique_id=1765602040 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 38)
 
-[node name="Button63" parent="." unique_id=686947370 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 76.0
-offset_right = 111.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D44" parent="." unique_id=1235610534 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 50)
 
-[node name="Button64" parent="." unique_id=1427670748 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 61.0
-offset_right = 141.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D45" parent="." unique_id=2024452776 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 50)
 
-[node name="Button65" parent="." unique_id=917368079 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 61.0
-offset_right = 156.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D46" parent="." unique_id=1290502392 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 50)
 
-[node name="Button66" parent="." unique_id=1768131080 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 61.0
-offset_right = 171.0
-offset_bottom = 80.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D47" parent="." unique_id=1398188010 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 50)
 
-[node name="Button67" parent="." unique_id=531578346 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 76.0
-offset_right = 126.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D48" parent="." unique_id=1744249424 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 50)
 
-[node name="Button68" parent="." unique_id=627899732 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 76.0
-offset_right = 141.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D49" parent="." unique_id=1282729797 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 50)
 
-[node name="Button69" parent="." unique_id=1638512748 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 76.0
-offset_right = 156.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D50" parent="." unique_id=1001345472 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 50)
 
-[node name="Button70" parent="." unique_id=989618298 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 76.0
-offset_right = 171.0
-offset_bottom = 95.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D51" parent="." unique_id=1526470727 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 50)
 
-[node name="Button71" parent="." unique_id=1553338446 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 91.0
-offset_right = 126.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D52" parent="." unique_id=340228944 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 50)
 
-[node name="Button72" parent="." unique_id=49503663 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 91.0
-offset_right = 111.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D53" parent="." unique_id=226406911 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 50)
 
-[node name="Button73" parent="." unique_id=1273702094 instance=ExtResource("1_glv2v")]
-offset_left = 91.0
-offset_top = 106.0
-offset_right = 111.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D54" parent="." unique_id=681626141 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 50)
 
-[node name="Button74" parent="." unique_id=398052297 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 91.0
-offset_right = 141.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D55" parent="." unique_id=91991170 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 50)
 
-[node name="Button75" parent="." unique_id=1774631278 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 91.0
-offset_right = 156.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D56" parent="." unique_id=979606101 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 50)
 
-[node name="Button76" parent="." unique_id=1794817065 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 91.0
-offset_right = 171.0
-offset_bottom = 110.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D57" parent="." unique_id=610517907 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 50)
 
-[node name="Button77" parent="." unique_id=974530184 instance=ExtResource("1_glv2v")]
-offset_left = 106.0
-offset_top = 106.0
-offset_right = 126.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D58" parent="." unique_id=2137290950 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 62)
 
-[node name="Button78" parent="." unique_id=2021759186 instance=ExtResource("1_glv2v")]
-offset_left = 121.0
-offset_top = 106.0
-offset_right = 141.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D59" parent="." unique_id=98335159 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 62)
 
-[node name="Button79" parent="." unique_id=1063141744 instance=ExtResource("1_glv2v")]
-offset_left = 136.0
-offset_top = 106.0
-offset_right = 156.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D60" parent="." unique_id=1063543260 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 62)
 
-[node name="Button80" parent="." unique_id=1358203365 instance=ExtResource("1_glv2v")]
-offset_left = 151.0
-offset_top = 106.0
-offset_right = 171.0
-offset_bottom = 125.0
-metadata/_edit_use_anchors_ = true
+[node name="Sprite2D61" parent="." unique_id=294348789 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 62)
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=33152202]
-modulate = Color(0.2542059, 0.2542059, 0.25420588, 1)
-position = Vector2(184.00002, 57)
-scale = Vector2(2.0000002, 2)
-texture = ExtResource("2_r0du0")
+[node name="Sprite2D62" parent="." unique_id=1946774558 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 62)
 
-[node name="Button81" parent="." unique_id=1446775821 instance=ExtResource("2_uu6xs")]
-offset_left = 173.0
-offset_top = 46.0
-offset_right = 195.0
-offset_bottom = 69.0
+[node name="Sprite2D63" parent="." unique_id=200233442 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 62)
+
+[node name="Sprite2D64" parent="." unique_id=531618202 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 62)
+
+[node name="Sprite2D65" parent="." unique_id=27684374 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 62)
+
+[node name="Sprite2D66" parent="." unique_id=506526057 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 62)
+
+[node name="Sprite2D67" parent="." unique_id=855864228 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 62)
+
+[node name="Sprite2D68" parent="." unique_id=1999884100 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 62)
+
+[node name="Sprite2D69" parent="." unique_id=1078873698 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 62)
+
+[node name="Sprite2D70" parent="." unique_id=847073733 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 62)
+
+[node name="Sprite2D71" parent="." unique_id=2114086743 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 62)
+
+[node name="Sprite2D72" parent="." unique_id=244201619 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 74)
+
+[node name="Sprite2D73" parent="." unique_id=1114334993 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 74)
+
+[node name="Sprite2D74" parent="." unique_id=1233437298 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 74)
+
+[node name="Sprite2D75" parent="." unique_id=831576903 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 74)
+
+[node name="Sprite2D76" parent="." unique_id=752319014 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 74)
+
+[node name="Sprite2D77" parent="." unique_id=961307829 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 74)
+
+[node name="Sprite2D78" parent="." unique_id=1794507547 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 74)
+
+[node name="Sprite2D79" parent="." unique_id=275463344 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 74)
+
+[node name="Sprite2D80" parent="." unique_id=1634546297 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 74)
+
+[node name="Sprite2D81" parent="." unique_id=1344483926 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 74)
+
+[node name="Sprite2D82" parent="." unique_id=1242341414 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 74)
+
+[node name="Sprite2D83" parent="." unique_id=749936838 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 74)
+
+[node name="Sprite2D84" parent="." unique_id=1356653603 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 74)
+
+[node name="Sprite2D85" parent="." unique_id=2023710777 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 74)
+
+[node name="Sprite2D86" parent="." unique_id=1476880706 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 86)
+
+[node name="Sprite2D87" parent="." unique_id=1956733063 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 86)
+
+[node name="Sprite2D88" parent="." unique_id=1595342340 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 86)
+
+[node name="Sprite2D89" parent="." unique_id=450916105 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 86)
+
+[node name="Sprite2D90" parent="." unique_id=1697064732 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 86)
+
+[node name="Sprite2D91" parent="." unique_id=695310409 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 86)
+
+[node name="Sprite2D92" parent="." unique_id=48859391 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 86)
+
+[node name="Sprite2D93" parent="." unique_id=953816904 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 86)
+
+[node name="Sprite2D94" parent="." unique_id=844102292 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 86)
+
+[node name="Sprite2D95" parent="." unique_id=897348669 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 86)
+
+[node name="Sprite2D96" parent="." unique_id=759894746 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 86)
+
+[node name="Sprite2D97" parent="." unique_id=228519562 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 86)
+
+[node name="Sprite2D98" parent="." unique_id=1560954670 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 86)
+
+[node name="Sprite2D99" parent="." unique_id=1631894499 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 86)
+
+[node name="Sprite2D100" parent="." unique_id=1512478811 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 98)
+
+[node name="Sprite2D101" parent="." unique_id=435092184 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 98)
+
+[node name="Sprite2D102" parent="." unique_id=1192514002 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 98)
+
+[node name="Sprite2D103" parent="." unique_id=1719632259 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 98)
+
+[node name="Sprite2D104" parent="." unique_id=1764837267 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 98)
+
+[node name="Sprite2D105" parent="." unique_id=822919622 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 98)
+
+[node name="Sprite2D106" parent="." unique_id=683049213 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 98)
+
+[node name="Sprite2D107" parent="." unique_id=1152425249 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 98)
+
+[node name="Sprite2D108" parent="." unique_id=433057179 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 98)
+
+[node name="Sprite2D109" parent="." unique_id=220058466 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 98)
+
+[node name="Sprite2D110" parent="." unique_id=366584200 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 98)
+
+[node name="Sprite2D111" parent="." unique_id=1976449339 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 98)
+
+[node name="Sprite2D112" parent="." unique_id=1686584311 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 98)
+
+[node name="Sprite2D113" parent="." unique_id=988796198 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 98)
+
+[node name="Sprite2D114" parent="." unique_id=1456742153 instance=ExtResource("1_glv2v")]
+position = Vector2(9, 110)
+
+[node name="Sprite2D115" parent="." unique_id=1671393928 instance=ExtResource("1_glv2v")]
+position = Vector2(21, 110)
+
+[node name="Sprite2D116" parent="." unique_id=608478561 instance=ExtResource("1_glv2v")]
+position = Vector2(33, 110)
+
+[node name="Sprite2D117" parent="." unique_id=593382447 instance=ExtResource("1_glv2v")]
+position = Vector2(45, 110)
+
+[node name="Sprite2D118" parent="." unique_id=1270119972 instance=ExtResource("1_glv2v")]
+position = Vector2(57, 110)
+
+[node name="Sprite2D119" parent="." unique_id=185478616 instance=ExtResource("1_glv2v")]
+position = Vector2(69, 110)
+
+[node name="Sprite2D120" parent="." unique_id=1979353930 instance=ExtResource("1_glv2v")]
+position = Vector2(81, 110)
+
+[node name="Sprite2D121" parent="." unique_id=1334253707 instance=ExtResource("1_glv2v")]
+position = Vector2(92, 110)
+
+[node name="Sprite2D122" parent="." unique_id=1318102563 instance=ExtResource("1_glv2v")]
+position = Vector2(104, 110)
+
+[node name="Sprite2D123" parent="." unique_id=1263607315 instance=ExtResource("1_glv2v")]
+position = Vector2(116, 110)
+
+[node name="Sprite2D124" parent="." unique_id=783337672 instance=ExtResource("1_glv2v")]
+position = Vector2(128, 110)
+
+[node name="Sprite2D125" parent="." unique_id=1945344660 instance=ExtResource("1_glv2v")]
+position = Vector2(140, 110)
+
+[node name="Sprite2D126" parent="." unique_id=1830618354 instance=ExtResource("1_glv2v")]
+position = Vector2(151, 110)
+
+[node name="Sprite2D127" parent="." unique_id=1473981738 instance=ExtResource("1_glv2v")]
+position = Vector2(163.00002, 110)
+
+[node name="Sprite2D" parent="." unique_id=1959033065 instance=ExtResource("2_uu6xs")]
+position = Vector2(183.00002, 56)
+scale = Vector2(2.2187521, 2.2187502)
